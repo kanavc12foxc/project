@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+Packages/FitnessCore/.build/
+DerivedData/
+*.xcresult
+xcuserdata/
+**/xcuserdata/
+FitnessApp.xcodeproj/project.xcworkspace/
